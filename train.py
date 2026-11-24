@@ -1,4 +1,4 @@
-print("Training model...")
-
 model_name = "RandomForest"
-print(f"Model: {model_name}")
+n_estimators = 100
+
+print(f"Training {model_name}")
