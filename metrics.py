@@ -1,0 +1,1 @@
+metrics = ("cosine_distance", "manhaten_distance")
