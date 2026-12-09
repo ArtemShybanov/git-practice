@@ -13,4 +13,4 @@ def accuracy(y_true, y_pred):
         for actual, predicted in zip(y_true, y_pred)
     )
 
-    return correct/len(y_true)
+    return 0
