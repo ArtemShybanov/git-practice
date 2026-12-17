@@ -1,0 +1,2 @@
+MODEL_NAME = "RandomForest"
+THRESHOLD = 0.5
