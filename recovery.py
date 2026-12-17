@@ -1,2 +1,4 @@
 MODEL_NAME = "RandomForest"
 THRESHOLD = 0.8
+TIMEOUT = 30
+MAX_RETRIES = 3
