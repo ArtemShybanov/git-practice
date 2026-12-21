@@ -1,2 +1,2 @@
 def predict():
-    return {"status": "success"}
+    return {"class": "true"}
