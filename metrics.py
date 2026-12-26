@@ -1,4 +1,4 @@
-metrics = ("cosine_distance", "manhaten_distance")
+metrics = ("precision", "accuracy")
 
 def accuracy(y_true, y_pred):
 
